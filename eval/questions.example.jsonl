@@ -1,0 +1,2 @@
+{"question": "What is gradient descent?", "answerable": true, "expected": [{"file": "lecture1.pdf", "page": 3}], "key_points": ["It moves parameters against the gradient", "The learning rate sets the step size"]}
+{"question": "What is the capital of Australia?", "answerable": false, "expected": []}

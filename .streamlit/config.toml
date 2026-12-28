@@ -1,0 +1,10 @@
+[server]
+# The app has no login, so only accept connections from this computer.
+address = "localhost"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+# Hide developer controls such as "Deploy".
+toolbarMode = "viewer"
